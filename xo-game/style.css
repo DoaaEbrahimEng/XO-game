@@ -1,0 +1,90 @@
+body {
+margin: 0;
+padding: 0;
+background-image: linear-gradient(to bottom right,rgba(57, 57, 233, 0.89),rgba(78, 19, 154 ));
+height: 100vh;
+
+display: flex;
+justify-content: center;
+align-items: center;
+font-family: system-ui;
+}
+.game{
+    width: 90%;
+    
+    background-color: rgb(25, 78, 215);
+    border-radius: 10px;
+   
+}
+.dash{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(3, 6, 51);
+    background-color:rgb(5, 190, 246);
+    font-size: 30px;
+    font-weight: 800;
+  border: 3px  rgb(3, 6, 51) solid ;
+  border-radius: 10px;
+}
+.dash span{
+    margin-right: 20px;
+    color: rgb(255, 255, 255) ;
+}
+.sq{
+    display: flex;
+    color: rgb(5, 190, 246) ;
+    flex-wrap: wrap;
+    justify-content: center;
+  padding-bottom: 5px;
+}
+.s{  font-size: 80px;
+    background-color: rgb(102, 80, 247);
+   margin: 7px;
+    width: 30%;
+    height: 120px;
+    border-radius: 10px;
+    transition: .4s;
+   color:skyblue;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+  font-weight: 700;
+}
+
+.s:hover{
+  background-color: rgb(3, 6, 51);
+}
+@media  (max-width:1000px)and (min-width:651px) {
+  .game{
+    width: 65%;
+      
+   }
+.s{
+  
+    height: 170px;
+   
+}
+
+} 
+  
+@media  (max-width:1300px)and (min-width:1000px) {
+    
+  .game{
+   width: 50%;
+     
+  }
+  .s{
+    height: 150px;
+  }
+  } 
+  @media  (max-width:1900px)and (min-width:1300px) {
+    
+    .game{
+     width: 50%;
+       
+    }
+    .s{
+      height: 170px;
+    }
+    } 
